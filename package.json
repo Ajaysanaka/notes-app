@@ -1,0 +1,21 @@
+{
+  "name": "notes-app-main",
+  "version": "1.0.0",
+  "description": "The **Online Notes App** is a personal productivity tool built with **Laravel** and **MySQL**, allowing users to create, organize, and manage notes online. It supports rich text editing, tagging, searching, and privacy options.",
+  "main": "script.js",
+  "scripts": {
+    "dev": "npx live-server",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
